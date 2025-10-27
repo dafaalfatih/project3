@@ -1,0 +1,232 @@
+/* font poppins */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+/* font playfair display */
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+/* nvbr */
+nav {
+  color: black;
+  /* background: linear-gradient(to right, #ababab, #ffffff); */
+  /* box-shadow: 2px 4px 8px rgba(0, 0, 0, 0.563); */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 40px;
+  margin-bottom: 50px;
+}
+
+/* brand logo */
+.brand-wrapper {
+  color: black;
+  font-size: 22px;
+  font-weight: bold;
+  display: flex;
+  flex-direction: column;
+
+  text-decoration: none;
+}
+
+.bawah-link {
+  font-size: 15px;
+  text-align: center;
+}
+
+/* menu */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+nav a:hover {
+  border-bottom: 2px solid #000000;
+  color: #505050;
+}
+/* teks content */
+h1 {
+  font-family: "Playfair Display", sans-serif;
+  font-size: 52px;
+  line-height: 100%;
+  margin: 20px;
+}
+p {
+  font-family: "Poppins", sans-serif;
+  font-size: 18px;
+  margin: 34px;
+}
+/* content */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 80px 100px;
+  gap: 60px;
+}
+
+/* text */
+.hero-text {
+  flex: 1;
+  max-width: 550px;
+}
+
+.hero-text h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 50px;
+  line-height: 1.2;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+.hero-text p {
+  color: #505050;
+  font-size: 17px;
+  margin-bottom: 30px;
+}
+
+/* button */
+.cta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.btn-main {
+  background-color: #f2f0df;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 25px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-main:hover {
+  background-color: #e5e3d4;
+}
+
+.link {
+  color: #000;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+/* boox harga */
+.stats {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  border: 1px solid #ccc;
+  border-radius: 19px;
+  padding: 20px 25px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+  transition: all 0.3s ease;
+}
+.stats:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.35);
+}
+
+.stats .number {
+  font-size: 48px;
+  font-weight: 500;
+  color: #222;
+}
+
+/* GAMBAR KANAN */
+.hero-img {
+  /* flex: 1; */
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  /* grid-template-rows: repeat(2, auto); */
+  gap: 20px;
+}
+
+.img1 {
+  grid-row: span 2;
+}
+
+.card {
+  width: 400px;
+  border-radius: 15px;
+  overflow: hidden;
+  background: #f7f7f7;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: 0.3s ease;
+}
+
+.card:hover img {
+  transform: scale(1.02);
+}
+.img1 {
+  width: 350px;
+  height: 610px;
+}
+.img2 {
+  width: 350px;
+  height: 300px;
+}
+.img3 {
+  width: 350px;
+  height: 290px;
+}
+/* INFO DI BAWAH GAMBAR */
+.info {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  right: 10px;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 10px;
+  padding: 20px;
+  font-size: 13px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+.info:hover {
+  transform: translateY(-5px);
+  background: rgba(255, 255, 255, 1);
+}
+
+.info h4 {
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.info p {
+  color: #4b4a4a;
+  margin: 0;
+  font-size: 12px;
+}
